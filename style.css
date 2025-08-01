@@ -1,0 +1,106 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: antiquewhite;
+    font-family: 'Georgia', serif;
+}
+
+.fixed {
+    margin-left: 20px;
+}
+
+.container {
+    width: 700px;
+    height: auto;
+    margin: auto;
+    margin-top: 50PX;
+    margin-bottom: 100PX;
+    background-color: white;
+    border-radius: 30px;
+}
+
+.img-container {
+    max-width: 96%;
+    margin: auto;
+
+}
+
+.img-container img {
+    width: 100%;
+    padding: 15px;
+    border-radius: 30px;
+}
+
+.heading {
+    margin-left: 20px;
+}
+
+.preparation {
+    background-color: beige;
+    margin-left: 40px;
+    margin-top: 20px;
+    line-height: 2;
+}
+
+.preparation li {
+    margin-left: 20px;
+    padding-left: 10px;
+}
+
+.ingredients {
+    margin-top: 20px;
+
+    line-height: 2;
+}
+
+.ingredients li {
+    margin-left: 25px;
+    padding-left: 10px;
+}
+
+.color {
+    color: rgb(96, 6, 6);
+}
+
+.instruction li {
+    margin-left: 40px;
+    padding-left: 20px;
+    list-style: number;
+    line-height: 1.5;
+}
+
+.instruction hr {
+    color: rgb(224, 214, 214);
+    margin-top: 20px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 600px;
+}
+
+td {
+    padding: 14px 18px;
+    text-align: left;
+}
+
+tr:not(:last-child) {
+    border-bottom: 1px solid #efe5dc;
+}
+
+.value {
+    font-weight: bold;
+    color: #9c5032;
+}
+
+.nutrition {
+    padding-bottom: 40px;
+}
+
+.red {
+    color: rgb(100, 8, 8);
+}
